@@ -1,0 +1,3 @@
+# Track only the managed document skill under artifacts.
+/artifacts/*
+!/artifacts/software-upstream-documents/

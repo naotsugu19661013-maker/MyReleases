@@ -6,19 +6,20 @@
 
 - **X-Cursor**: Windows向けのマウスカーソル視認性向上アプリケーション。
 - **VoiceClick**: カーソル位置のUIテキストを読み上げるWindowsアプリケーション。
-- **VoiceClick関連資料**: 基本設計を題材にした小説版の文書とドラマ仕立ての脚本。
 - **文書作成用スキル**: 上流ソフトウェア文書の作成・改訂・監査に使用するスキルと参照資料。
 
 ## ファイル案内
 
 - [文書案内・現在有効な正本](docs/00_管理/README.md)
 - [software-upstream-documents スキル改善方針書 v1.0（承認済み・正式版）](docs/20_設計/software-upstream-documents_スキル改善方針書_v1.0.md)
-- [小説版 VoiceClick v3.0 基本設計書 v0.1](artifacts/小説版ボイスクリックv3.0_基本設計書_v0.1.md)
-- [ドラマ仕立て脚本：ボイスクリック基本設計 v0.1](artifacts/ドラマ仕立て脚本ボイスクリック基本設計_v0.1.md)
 - [文書作成用スキル](artifacts/software-upstream-documents/SKILL.md)
 - [GitHub Release公開用スキル](.agents/skills/publish-github-release/SKILL.md)
 
-VoiceClickの基本設計正本はこのリポジトリに含まれていません。小説版の文書内にある正本への相対リンクは、このリポジトリでは参照できません。
+## Gitの管理範囲
+
+`artifacts` 配下で追跡するのは、`artifacts/software-upstream-documents/` とその配下のファイルだけです。それ以外のファイルとフォルダーは手元の参照用とし、[.gitignore](.gitignore)でコミット対象から除外します。参照用ファイルは、新しくクローンした環境には含まれません。
+
+`docs/` の管理文書と `.agents/` の公開用スキルは、引き続きGitで管理します。追跡を解除した参照資料の過去の内容は、Git履歴から確認できます。
 
 ## アプリケーションの配布
 
@@ -29,3 +30,9 @@ VoiceClickの基本設計正本はこのリポジトリに含まれていませ�
 - [リリース情報](https://github.com/naotsugu19661013-maker/MyReleases/releases/tag/voiceclick-v1.00)
 - [配布ZIP: VoiceClick_v1.00.zip](https://github.com/naotsugu19661013-maker/MyReleases/releases/download/voiceclick-v1.00/VoiceClick_v1.00.zip)
 - SHA-256: `D3111423DCDD6BB5D860F573FCFC03918DEB70F749C850E63ACE37EF5EFE2364`
+
+### X-Cursor v1.2.0
+
+- [リリース情報](https://github.com/naotsugu19661013-maker/MyReleases/releases/tag/x-cursor-v1.2.0)
+- [配布ZIP: X-Cursor_v1.2.0_win-x64_portable.zip](https://github.com/naotsugu19661013-maker/MyReleases/releases/download/x-cursor-v1.2.0/X-Cursor_v1.2.0_win-x64_portable.zip)
+- SHA-256: `D8E0F78D4A7C75FE89E8A7D02E6DFE56F62D0AFF4F72B454D101B9D11D0B5B45`
