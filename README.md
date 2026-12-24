@@ -31,8 +31,8 @@
 - [配布ZIP: VoiceClick_v1.00.zip](https://github.com/naotsugu19661013-maker/MyReleases/releases/download/voiceclick-v1.00/VoiceClick_v1.00.zip)
 - SHA-256: `D3111423DCDD6BB5D860F573FCFC03918DEB70F749C850E63ACE37EF5EFE2364`
 
-### X-Cursor v1.2.0
+### X-Cursor v1.2.1
 
-- [リリース情報](https://github.com/naotsugu19661013-maker/MyReleases/releases/tag/x-cursor-v1.2.0)
-- [配布ZIP: X-Cursor_v1.2.0_win-x64_portable.zip](https://github.com/naotsugu19661013-maker/MyReleases/releases/download/x-cursor-v1.2.0/X-Cursor_v1.2.0_win-x64_portable.zip)
-- SHA-256: `D8E0F78D4A7C75FE89E8A7D02E6DFE56F62D0AFF4F72B454D101B9D11D0B5B45`
+- [リリース情報](https://github.com/naotsugu19661013-maker/MyReleases/releases/tag/x-cursor-v1.2.1)
+- [配布ZIP: X-Cursor_v1.2.1_win-x64_portable.zip](https://github.com/naotsugu19661013-maker/MyReleases/releases/download/x-cursor-v1.2.1/X-Cursor_v1.2.1_win-x64_portable.zip)
+- SHA-256: `3774D9858E19B06496DB381D4D2585F7B58DF3170B7D0C9E0D78B0E5249ADD61`
